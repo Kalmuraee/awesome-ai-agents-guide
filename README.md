@@ -17,6 +17,7 @@ Please note, this repository is a voluntary project and does not list all existi
 ### Overview
 
 - LLM Agent
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
     - [Agent](#agent)
     - [Profile](#profile)
     - [Planning](#planning-and-reasoning)
@@ -68,7 +69,8 @@ Additionally, in [Practices for Governing Agentic AI Systems](https://openai.com
 **Misc**
 
 - 2025.XX - Micheal Lanham, GPT Agents in Action [[manning](https://www.manning.com/books/gpt-agents-in-action)]
-- 2024.XX - LangChain, Go autonomous  with LangChain Agents [[langchain](https://www.langchain.com/agents)]
+- 2024.XX - LangChain, Go autonomous 
+with LangChain Agents [[langchain](https://www.langchain.com/agents)]
 - 2024.06 - DeepLearning.AI, AI Agents in LangGraph [[deeplearning.ai](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)]
 - 2024.05 - DeepLeanring.AI, AI Agentic Design Patterns with AutoGen [[deeplearning.ai](https://www.deeplearning.ai/short-courses/ai-agentic-design-patterns-with-autogen/)]
 - 2024.05 - DeepLearning.AI, Multi AI Agent Systems with crewAI [[deeplearning.ai](https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/)]
